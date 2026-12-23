@@ -11,12 +11,6 @@
   &nbsp;·&nbsp; macOS 14 or later &nbsp;·&nbsp; Apple silicon and Intel
 </p>
 
-<p align="center">
-  <img src="assets/halo-tools.webp" width="480" alt="Animation: Clean Safely moves 710 MB to the Trash, then Lock Keyboard locks the keys while a cloth wipes the dust off, and holding esc unlocks them.">
-  <br>
-  <sub>New: the Tools tab. <a href="https://github.com/bishwamandal/halo/raw/main/assets/halo-tools.mp4">Download the video with sound</a></sub>
-</p>
-
 ---
 
 ## Why Halo
