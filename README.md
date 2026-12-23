@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="assets/halo-tools.mp4"><img src="assets/halo-tools.webp" width="480" alt="Animation: Clean Safely moves 710 MB to the Trash, then Lock Keyboard locks the keys while a cloth wipes the dust off, and holding esc unlocks them."></a>
+  <img src="assets/halo-tools.webp" width="480" alt="Animation: Clean Safely moves 710 MB to the Trash, then Lock Keyboard locks the keys while a cloth wipes the dust off, and holding esc unlocks them.">
   <br>
-  <sub>New: the Tools tab. <a href="assets/halo-tools.mp4">Watch with sound</a></sub>
+  <sub>New: the Tools tab. <a href="https://github.com/bishwamandal/halo/raw/main/assets/halo-tools.mp4">Download the video with sound</a></sub>
 </p>
 
 ---
